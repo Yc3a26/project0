@@ -17,10 +17,6 @@ How to Open the Website
 1.Install the Live Server extension in VS Code.
 2.Open the yuhan project0 folder in VS Code.
 3.Right-click index.html and select Open with Live Server.
-Tools and Dependencies
-1.VS Code and Live Server – To open and preview the website.
-2.HTML, CSS and JavaScript – To build the pages, animate the toothbrush and make its parts clickable.
-3.Anthropic API key – To get an answer from Claude when visitors click Ask AI.
 
 Tools and Dependencies
 
