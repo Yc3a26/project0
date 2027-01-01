@@ -1,5 +1,8 @@
 Video link: https://youtu.be/5WHDgkk3X40?is=17DPmDzCiBmxhVey
 
+Project Summary
+I made an interactive website about the hidden costs of an electric toothbrush. I drew seven pictures and used CSS to show teeth getting cleaner as we brush. Visitors can then take the toothbrush apart and click on each part to learn about it. For example, clicking on the battery shows some of the health risks workers face when making it. I used HTML, CSS and JavaScript to build the website. Next, I want to load the toothbrush facts from a JSON file and get the Ask AI button to show an answer from Claude.
+
 What I Did
 
 I made an interactive website about electric toothbrushes. I drew seven pictures and used CSS to turn them into a short animation that shows teeth getting cleaner as we brush. Visitors can play the animation at different speeds, then take the toothbrush apart with a few clicks. I used JavaScript to make the parts move and show a short fact when someone clicks on them.
