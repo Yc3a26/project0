@@ -1,3 +1,4 @@
+Video link: https://youtu.be/NUYvHFm9f0I?is=DiHP-vd_Sw6yDO1F 
 What I Did
 I made an interactive website about electric toothbrushes. I drew seven pictures and used CSS to turn them into a short animation that shows teeth getting cleaner as we brush. Visitors can play the animation at different speeds, then take the toothbrush apart with a few clicks. I used JavaScript to make the parts move and show a short fact when someone clicks on them.
 I hope that as visitors explore each part, they also discover some of the hidden costs of using an electric toothbrush, from the plastic waste it leaves behind to the health risks some workers face when making its battery.
