@@ -19,6 +19,13 @@ Tools and Dependencies
 2.HTML, CSS and JavaScript – To build the pages, animate the toothbrush and make its parts clickable.
 3.Anthropic API key – To get an answer from Claude when visitors click Ask AI.
 
+Tools and Dependencies
+
+VS Code
+HTML, CSS and JavaScript
+Node.js 18
+API key
+
 File Index
 
 Project0 .pptx: My project slides.
